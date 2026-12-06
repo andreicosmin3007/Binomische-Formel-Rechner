@@ -9,5 +9,5 @@ Ein einfacher CLI-Rechner in C++ zur Berechnung der drei binomischen Formeln:
 ## Kompilieren & Ausführen
 
 ```bash
-clang++ main.cpp -o rechner
+clang++ binomische_formel.cpp -o rechner
 ./rechner
